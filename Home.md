@@ -16,3 +16,4 @@ https://blog.naver.com/kks227/220777103650
  **점화식 중요!!**
  * 백준 기준으로 재귀의 깊이가 정해져 있어서 ****Top-Down**** 방식 보단 **Bottom-Up** 방식으로 하는 것이 좋아 보임
  * https://m.blog.naver.com/dgsw102/221218467828    -->     어느 정도 수학 필요함
+ * 2156문제 해설: https://limkydev.tistory.com/112
