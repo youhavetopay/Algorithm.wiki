@@ -22,7 +22,7 @@ https://blog.naver.com/kks227/220777103650
  * 2156문제 해설: https://limkydev.tistory.com/112
       *  **LIS 최장증가부분수열**
           * https://shoark7.github.io/programming/algorithm/3-LIS-algorithms
-dp 접근 법
+ * dp 접근 법
    1. 최적해의 구조의 특징을 찾는다
    2. 최적해의 값을 재귀적으로 정의
    3. 최적해의 값을 일반적으로 Bottom-up 방법으로 계산 (반복문 으로 )
