@@ -11,6 +11,10 @@ https://ryute.tistory.com/m/33
 * https://covenant.tistory.com/220
 * CS기본지식? : https://github.com/WeareSoft/tech-interview#1-data-structure 
 
+
+### 삼성 SW 역량 관련
+* 강의 :  https://swexpertacademy.com/main/main.do
+
 ## 기본 알고리즘 설명 블로그
 * https://blog.naver.com/kks227/220777103650
 * 동빈나블로그 : https://m.blog.naver.com/ndb796/221230994142
