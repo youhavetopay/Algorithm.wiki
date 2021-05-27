@@ -6,7 +6,7 @@ https://plzrun.tistory.com/entry/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%AC%B8%
 <br>
 * 기초알고리즘문제?
 https://ryute.tistory.com/m/33
-
+* https://www.acmicpc.net/board/view/25456
 ### 코딩테스트 공부법?
 * https://covenant.tistory.com/220
 * CS기본지식? : https://github.com/WeareSoft/tech-interview#1-data-structure 
