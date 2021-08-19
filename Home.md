@@ -13,7 +13,7 @@ https://ryute.tistory.com/m/33
 * https://covenant.tistory.com/220
 * CS기본지식? : https://github.com/WeareSoft/tech-interview#1-data-structure 
 * 면접대비 :  https://wooaoe.tistory.com/55?category=822650
-
+* 면접대비2 : https://github.com/gyoogle/tech-interview-for-developer
 
 ### 삼성 SW 역량 관련
 * 강의 :  https://swexpertacademy.com/main/main.do
