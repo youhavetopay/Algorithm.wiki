@@ -24,6 +24,9 @@ https://engineering.linecorp.com/ko/blog/line-ads-devops-culture/?fbclid=IwAR0B6
 * https://blog.naver.com/kks227/220777103650
 * 동빈나블로그 : https://m.blog.naver.com/ndb796/221230994142
 
+
+* https://courses.csail.mit.edu/6.006/fall11/notes.shtml
+
  1. ## 입출력
   * 파이썬: print에서 출력하는 방식과 for 문 활용하면 어렵지 않은 듯
 
